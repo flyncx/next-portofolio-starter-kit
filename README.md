@@ -2,7 +2,7 @@
 
 This is a porfolio site template complete with a blog. Includes:
 
-- Fixes [this issue](https://github.com/vercel/examples/issues/1141)
+- **Fixes** [_this issue_](https://github.com/vercel/examples/issues/1141)
 - MDX and Markdown support
 - Optimized for SEO (sitemap, robots, JSON-LD schema)
 - RSS Feed
